@@ -5,7 +5,8 @@ import sekolah from "../assets/sekolah.jpg"
 import About from "./about"
 
 
-function Beranda({bahu}) {
+
+function Beranda({ bahu }) {
 
 
   return (
@@ -21,18 +22,23 @@ function Beranda({bahu}) {
             scrollHint="Scroll to explore"
             useWindowScroll
           >
-            <Home  apakek={bahu}/>
+            <Home apakek={bahu} />
           </ScrollExpand>
         </div>
 
 
-        <div className="bg-white text-black py-10">
-          <About />
+        <div>
+
+          <div className="bg-white text-black py-10">
+            <About />
+          </div>
+          <footer>
+            <Footer />
+          </footer>
         </div>
+
       </main>
-      <footer>
-        <Footer />
-      </footer>
+
     </>
   )
 }
