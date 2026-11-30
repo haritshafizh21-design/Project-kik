@@ -1,7 +1,6 @@
 'use client';
-
-
 import { useCallback, useEffect, useRef } from 'react';
+import AnimatedContent from './AnimatedContent';
 
 
 const clamp = (v, a, b) => (v < a ? a : v > b ? b : v);
@@ -46,20 +45,20 @@ const ScrollExpand = ({
 
   const propsRef = useRef({});
 
-  useEffect(()=>{
+  useEffect(() => {
     propsRef.current = {
-    startWidth,
-    startHeight,
-    startRadius,
-    endRadius,
-    mediaZoom,
-    scrollDistance,
-    holdDistance,
-    smoothing,
-    overlayScrim,
-    useWindowScroll,
-    enabled
-  };
+      startWidth,
+      startHeight,
+      startRadius,
+      endRadius,
+      mediaZoom,
+      scrollDistance,
+      holdDistance,
+      smoothing,
+      overlayScrim,
+      useWindowScroll,
+      enabled
+    };
   })
 
 
@@ -241,12 +240,22 @@ const ScrollExpand = ({
             ) : null}
           </div>
           {title ? (
-            <div
-              ref={titleRef}
-              className="absolute inset-0 flex items-center justify-center m-0 px-[6%] text-center font-bold leading-none tracking-[-0.03em] text-white [font-size:var(--se-title-size)] [text-shadow:0_2px_24px_rgba(0,0,0,0.45)] pointer-events-none will-change-[opacity,transform]"
+            <AnimatedContent
+              distance={100}
+              direction="vertical"
+              duration={0.8}
+              ease="power3.out"
+              blur={0}
+              stagger={0.08}
+              threshold={0.1}
             >
-              {title}
-            </div>
+              <div
+                ref={titleRef}
+                className="absolute inset-0 flex items-center justify-center m-0 px-[6%] text-center font-bold leading-none tracking-[-0.03em] text-white [font-size:var(--se-title-size)] [text-shadow:0_2px_24px_rgba(0,0,0,0.45)] pointer-events-none will-change-[opacity,transform]"
+              >
+                {title}
+              </div>
+            </AnimatedContent>
           ) : null}
           {scrollHint ? (
             <div

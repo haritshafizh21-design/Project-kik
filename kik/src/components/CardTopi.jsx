@@ -12,7 +12,7 @@ function CardTopi() {
             {items.map((item) => (
                 <div 
                     key={item.id} 
-                    className="border-blue-500 border-2 rounded-2xl m-3 w-full max-w-1/3 max-md:max-w-85 p-4 flex gap-4 items-center bg-white shadow-sm"
+                    className="border-blue-500 border-2 rounded-2xl m-3 w-full max-w-98 max-md:max-w-85 p-8 flex gap-4 items-center bg-white shadow-sm"
                 >
                     <img 
                         src={item.gambar} 

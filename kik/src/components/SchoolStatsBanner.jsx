@@ -3,6 +3,7 @@ import { Users, Trophy } from 'lucide-react';
 import Teacher from '../assets/Teacher.png'
 import sekolah from '../assets/sekolah.jpg';
 
+
 const SchoolStatsBanner = () => {
   const stats = [
     {
