@@ -2,6 +2,7 @@ import CardTopi from "../components/CardTopi"
 import About3 from "../components/About3"
 import SchoolStatsBanner from "../components/SchoolStatsBanner"
 
+
 function About() {
     return (
         <div>
@@ -16,6 +17,7 @@ function About() {
                 <div className="w-120 flex flex-col gap-2.5 m-2.5">
                     <h1 className="text-blue-900 text-center text-5xl font-bold font-inter">Tentang Kami</h1>
                     <p className="font-ptc font-semibold flex flex-col-reverse text-center">Mengenal lebih dekat SMKN 5 Telkom Banda Aceh, sekolah kejuruan yang berkomitmen mencapai generasi unggul</p>
+
                 </div>
             </div>
             <About3 />

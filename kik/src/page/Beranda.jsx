@@ -3,11 +3,23 @@ import ScrollExpand from "../components/SroolExpand"
 import Footer from "../components/Footer"
 import sekolah from "../assets/sekolah.jpg"
 import About from "./About"
+import { NavLink, Link } from "react-router"
 import { ArrowUpRight } from "lucide-react"
+import CardGuru from "../components/CardGuru"
+import Jurusan from "./Jurusan"
 
 
 
 function Beranda({ bahu, scroll }) {
+
+  const ArrGuru = [
+    {nama:"john doe",mapel:"Matematika", image: "https://placehold.co/600x400"},
+    {nama:"john doe",mapel:"Matematika", image: "https://placehold.co/600x400"},
+    {nama:"john doe",mapel:"Matematika", image: "https://placehold.co/600x400"},
+    {nama:"john doe",mapel:"Matematika", image: "https://placehold.co/600x400"},
+    {nama:"john doe",mapel:"Matematika", image: "https://placehold.co/600x400"},
+    {nama:"john doe",mapel:"Matematika", image: "https://placehold.co/600x400"}
+  ]
 
 
   return (
@@ -33,19 +45,32 @@ function Beranda({ bahu, scroll }) {
         <div className=" text-black py-10">
           <About />
         </div>
-        <div>
-          <div className="flex justify-around gap-100 max-md:flex-col max-md:gap-8  items-center">
+        <div className="mt-20">
+          <div className="flex justify-around gap-80 max-md:flex-col max-md:gap-8  items-center">
             <div className="w-full max-w-98 flex items-center justify-center">
               <h1 className="font-bold font-inter text-6xl max-md:text-center">The People Behind Every Success.</h1>
             </div>
             <div className="w-full max-w-90 flex flex-col gap-3.5 justify-center max-md:text-center">
               <p className="font-ptc">Behind every student's journey is a teacher who inspires, guides, and supports them. Get to know the dedicated educators who make learning meaningful and shape the future of our school</p>
-              <div>
-                <p className="font-semibold font-ptc">Temui Pengajarmu</p>
-                <ArrowUpRight size={48} color="#fffcfa" strokeWidth={1.5} className=""/>
+              <div className="flex items-center gap-2 max-md:justify-center">
+
+                <p className="font-bold text-xl font-ptc">Temui Pengajarmu</p>
+                <NavLink>
+                  <Link to="/info-guru">
+                    <button className="flex items-center gap-2 bg-blue-600 text-white p-2 rounded-2xl   hover:bg-blue-700 transition-all ease-in-out duration-300 cursor-pointer font-semibold font-ptc">
+                      <ArrowUpRight className="h-6 w-6" strokeWidth={2.5} />
+                    </button>
+                  </Link>
+                </NavLink>
               </div>
             </div>
           </div>
+        </div>
+        <div className="flex gap-3.5 m-8 mt-20 p-2">
+          <CardGuru items={ArrGuru} />
+        </div>
+        <div>
+          <Jurusan />
         </div>
         <footer>
           <Footer />

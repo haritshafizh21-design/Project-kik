@@ -22,7 +22,6 @@ function App() {
       window.addEventListener("scroll", handleScroll, { passive: true });
       return () => window.removeEventListener("scroll", handleScroll);
     }, []);
-    console.log(scrollY)
 
     const [a, b] = useState(null)
 
