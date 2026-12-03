@@ -1,21 +1,28 @@
 function CardGuru({ items = [] }) {
-
-    return (
-        <>
-        {items.map((item, index)=>{
-            return(
-                <div className="bg-stone-100 shadow-xl  rounded-xl overflow-hidden"  key={index}>
-                   <img src={item.image} alt={item.nama} className="w-full object-cover  max-w-55 h-55  " /> 
-                   <div className="p-2 m-3">
-                    <h1 className="font-semibold font-inter text-3xs text-blue-950">{item.nama}</h1>
-                    <p className="text-gray-500 font-ptc">{item.mapel}</p>
-                   </div>
-                </div>
-            )
-        })}
-        </>
-    )
-
+  return (
+    <>
+      {items.map((item, index) => (
+        <div
+          key={index}
+          className="w-56 hover:transform cursor-pointer hover:scale-105 transition-all duration-300 ease-in-out shrink-0 overflow-hidden rounded-xl bg-stone-100 shadow-xl"
+        >
+          <img
+            src={item.image}
+            alt={item.nama}
+            className="h-56 w-full object-cover"
+          />
+          <div className="p-4">
+            <h3 className="truncate font-inter text-base font-semibold text-blue-950">
+              {item.nama}
+            </h3>
+            <p className="truncate font-ptc text-sm text-gray-500">
+              {item.mapel}
+            </p>
+          </div>
+        </div>
+      ))}
+    </>
+  );
 }
 
-export default CardGuru
+export default CardGuru;

@@ -13,12 +13,12 @@ import Jurusan from "./Jurusan"
 function Beranda({ bahu, scroll }) {
 
   const ArrGuru = [
-    {nama:"john doe",mapel:"Matematika", image: "https://placehold.co/600x400"},
-    {nama:"john doe",mapel:"Matematika", image: "https://placehold.co/600x400"},
-    {nama:"john doe",mapel:"Matematika", image: "https://placehold.co/600x400"},
-    {nama:"john doe",mapel:"Matematika", image: "https://placehold.co/600x400"},
-    {nama:"john doe",mapel:"Matematika", image: "https://placehold.co/600x400"},
-    {nama:"john doe",mapel:"Matematika", image: "https://placehold.co/600x400"}
+    { nama: "john doe", mapel: "Matematika", image: "https://placehold.co/600x400" },
+    { nama: "john doe", mapel: "Matematika", image: "https://placehold.co/600x400" },
+    { nama: "john doe", mapel: "Matematika", image: "https://placehold.co/600x400" },
+    { nama: "john doe", mapel: "Matematika", image: "https://placehold.co/600x400" },
+    { nama: "john doe", mapel: "Matematika", image: "https://placehold.co/600x400" },
+    { nama: "john doe", mapel: "Matematika", image: "https://placehold.co/600x400" },
   ]
 
 
@@ -66,9 +66,28 @@ function Beranda({ bahu, scroll }) {
             </div>
           </div>
         </div>
-        <div className="flex gap-3.5 m-8 mt-20 p-2">
-          <CardGuru items={ArrGuru} />
+
+
+        {/* carousel */}
+
+        <div class="relative w-full overflow-hidden mt-26 py-6 ">
+
+
+          <div class="animate-marquee flex">
+
+            <div class="flex shrink-0 items-center gap-6 pr-6">
+              <CardGuru items={ArrGuru} />
+            </div>
+
+
+            <div class="flex shrink-0 items-center gap-6 pr-6" aria-hidden="true">
+              <CardGuru items={ArrGuru} />
+            </div>
+
+          </div>
         </div>
+
+
         <div>
           <Jurusan />
         </div>
