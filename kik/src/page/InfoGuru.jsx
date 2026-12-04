@@ -5,6 +5,7 @@ import CardGuruManjang from "../components/CardGuruManjang"
 import ArrGuru2 from "../assets/data"
 import MapelNav from "../components/MapelNav"
 import { useState } from "react"
+import Footer from "../components/Footer";
 
 function InfoGuru({ show }) {
     const [aktifL, aktifS] = useState("Semua");
@@ -20,7 +21,6 @@ function InfoGuru({ show }) {
         'Kejuruan',
     ];
 
-    // Fungsi untuk memfilter data guru berdasarkan kategori yang aktif
     const getFilteredGuru = () => {
         switch (aktifL) {
             case 'Semua':
@@ -47,9 +47,9 @@ function InfoGuru({ show }) {
     const filteredGuruList = getFilteredGuru();
 
     const ArrGuru = [
-        { name: "john doe", posisi: "Kepala sekolah", imageUrl: "https://placehold.co/400x400" },
-        { name: "john doe", posisi: "Wakil kepala sekolah", imageUrl: "https://placehold.co/400x400" },
-        { name: "john doe", posisi: "Wali kelas", imageUrl: "https://placehold.co/400x400" }
+        { name: "Anas, S.Ag., M.Pd", posisi: "Kepala sekolah", imageUrl: "https://placehold.co/400x400" },
+        { name: "john doe", posisi: "null", imageUrl: "https://placehold.co/400x400" },
+        { name: "john doe", posisi: "null ", imageUrl: "https://placehold.co/400x400" }
     ];
 
     return (
@@ -110,6 +110,7 @@ function InfoGuru({ show }) {
                     <CardGuru items={filteredGuruList} />
                 </div>
             </div>
+            <Footer/>
         </>
     );
 }

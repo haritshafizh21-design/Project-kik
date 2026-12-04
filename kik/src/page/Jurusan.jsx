@@ -1,12 +1,17 @@
 import { ArrowDown } from 'lucide-react'
+import ScrollStack, { ScrollStackItem } from '../components/ScroolStack'
+import JurusanCard from '../components/JurusanCard'
+import tja from "../assets/tja.png"
+import rpl from "../assets/rpl.png"
+import pf from "../assets/pf.png"
 
 function Jurusan() {
     return (
         <>
             <div className="ml-19 h-screen flex flex-col justify-center items-start max-md:ml-0">
-                <div className="flex  items-center max-md:text-center gap-4 ml-10 max-md:ml-0 w-full max-w-2xl " >
-                    <div className="h-1 w-full max-w-22   bg-blue-800 max-md:hidden"></div>
-                    <p className="  text-2xl max-md:text-center font-ptc font-light">
+                <div className="flex items-center max-md:justify-center gap-4 ml-10 max-md:ml-0 w-full max-w-2xl">
+                    <div className="h-1 w-full max-w-22 bg-blue-800 max-md:hidden"></div>
+                    <p className="text-2xl font-ptc font-light">
                         KEAHLIAN
                     </p>
                 </div>
@@ -27,9 +32,37 @@ function Jurusan() {
                     </div>
                 </div>
             </div>
-            <div>
-                
-            </div>
+            <ScrollStack
+                useWindowScroll={true}
+                smoothScroll={false}
+                snap={false}
+            >
+                <ScrollStackItem itemClassName="!p-0 !bg-transparent">
+                    <JurusanCard
+                        image={tja}
+                        title="TJA"
+                        subtitle="Teknik Jaringan Akses"
+                        description="Jurusan ini mempelajari cara menyalurkan informasi atau data dari penyedia layanan hingga sampai ke perangkat pengguna akhir, baik melalui media kabel maupun nirkabel"
+                    />
+                </ScrollStackItem>
+
+                <ScrollStackItem itemClassName="!p-0 !bg-transparent">
+                    <JurusanCard
+                        image={rpl}
+                        title="RPL"
+                        subtitle="Rekayasa Perangkat Lunak"
+                        description=" RPL berfokus pada logika pemrograman dan coding di balik layar agar sebuah aplikasi bisa berjalan"
+                    />
+                </ScrollStackItem>
+                <ScrollStackItem itemClassName="!p-0 !bg-transparent">
+                    <JurusanCard
+                        image={pf}
+                        title="RPL"
+                        subtitle="Produksi Film,"
+                        description="Jurusan ini fokus pada proses pembuatan karya audio-visual secara menyeluruh, mulai dari tahap perencanaan ide hingga video atau film siap tayang."
+                    />
+                </ScrollStackItem>
+            </ScrollStack>
         </>
     )
 }
