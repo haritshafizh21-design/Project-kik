@@ -107,7 +107,7 @@ function InfoGuru({ show }) {
                     />
                 </div>
                 <div className="grid grid-cols-5 max-md:grid-cols-1 mt-8 gap-y-4">
-                    <CardGuru items={filteredGuruList} />
+                    <CardGuru key={aktifL} items={filteredGuruList} animated />
                 </div>
             </div>
             <Footer/>
