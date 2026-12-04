@@ -129,9 +129,6 @@ export default function MobileNavMenu({ isOpen = true, onClose }) {
                                 <p className="text-sm font-bold leading-tight">
                                     Daftar PPDB Sekarang
                                 </p>
-                                <p className="mt-0.5 text-[10px] text-violet-100">
-                                    Penerimaan peserta didik baru 2026/2027
-                                </p>
                             </div>
                         </div>
                         <ArrowUpRight className="h-4 w-4 shrink-0 text-white/90" />

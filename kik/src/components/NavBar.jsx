@@ -3,7 +3,7 @@ import { Menu } from 'lucide-react'
 
 function NavBar({click}) {
     return (
-        <header className='sticky top-0 z-10'>
+        <header className='sticky  top-0 z-10'>
             <nav className="bg-blue-950/50  p-2.5 flex justify-between" >
                 <div className='flex gap-7'>
                     <div>

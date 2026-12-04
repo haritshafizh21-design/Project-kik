@@ -7,10 +7,25 @@ import { NavLink, Link } from "react-router"
 import { ArrowUpRight } from "lucide-react"
 import CardGuru from "../components/CardGuru"
 import Jurusan from "./Jurusan"
+import { useState, useEffect } from "react"
+import NavBar from '../components/NavBar'
 
 
 
-function Beranda({ bahu, scroll }) {
+
+function Beranda({ bahu, }) {
+
+
+  const [scrollY, setScrollY] = useState(0);
+
+  useEffect(() => {
+    const handleScroll = () => {
+      setScrollY(window.scrollY);
+    };
+
+    window.addEventListener("scroll", handleScroll, { passive: true });
+    return () => window.removeEventListener("scroll", handleScroll);
+  }, []);
 
   const ArrGuru = [
     { nama: "john doe", mapel: "Matematika", image: "https://placehold.co/600x400" },
@@ -25,7 +40,7 @@ function Beranda({ bahu, scroll }) {
   return (
     <>
       <main>
-
+        {scrollY > 900 ? <NavBar click={bahu} /> : null}
 
         <div className="bg-black">
           <ScrollExpand
@@ -35,7 +50,7 @@ function Beranda({ bahu, scroll }) {
             scrollHint="Scroll to explore"
             useWindowScroll
           >
-            <Home apakek={bahu} scrool={scroll} />
+            <Home apakek={bahu} scrool={scrollY} />
           </ScrollExpand>
         </div>
 

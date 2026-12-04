@@ -1,27 +1,18 @@
 import Beranda from './page/Beranda'
 import { BrowserRouter, Routes, Route } from 'react-router'
 import MobileNavMenu from './components/MobileNavMenu'
-import { useState, useEffect } from 'react'
+import { useState,  } from 'react'
 import Kontak from './page/Kontak'
 import InfoGuru from './page/InfoGuru'
 import Galeri from './page/Galeri'
-import NavBar from './components/NavBar'
+import ScrollToTop from './components/ScrolToTop'
+
 
 
 
 function App() {
 
 
-    const [scrollY, setScrollY] = useState(0);
-
-    useEffect(() => {
-      const handleScroll = () => {
-        setScrollY(window.scrollY);
-      };
-
-      window.addEventListener("scroll", handleScroll, { passive: true });
-      return () => window.removeEventListener("scroll", handleScroll);
-    }, []);
 
     const [a, b] = useState(null)
 
@@ -34,11 +25,12 @@ function App() {
 
     return (
       <>
-          {scrollY > 900 ? <NavBar click={bahu}/>: null}
+         
         <BrowserRouter>
+        <ScrollToTop />
           <MobileNavMenu isOpen={a} onClose={ubah} />
           <Routes>
-            <Route path='/' element={<Beranda bahu={bahu} scroll={scrollY}/>} />
+            <Route path='/' element={<Beranda bahu={bahu}/>} />
             <Route path='/galeri' element={<Galeri show={bahu} />} />
             <Route path='/info-guru' element={<InfoGuru show={bahu} />} />
             <Route path='/kontak' element={<Kontak show={bahu} />} />

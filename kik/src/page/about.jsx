@@ -3,6 +3,7 @@ import About3 from "../components/About3"
 import SchoolStatsBanner from "../components/SchoolStatsBanner"
 
 
+
 function About() {
     return (
         <div>
@@ -21,6 +22,8 @@ function About() {
                 </div>
             </div>
             <About3 />
+
+            
             <div className="flex items-center justify-center mt-3 max-md:flex-col ">
                <CardTopi/>
             </div>
