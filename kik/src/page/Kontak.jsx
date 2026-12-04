@@ -130,50 +130,71 @@ export default function KontakSekolah({ show }) {
 
                 <div className="grid grid-cols-1 lg:grid-cols-3 gap-6">
 
-                    <div className="lg:col-span-2 bg-white border border-slate-200 p-6 rounded-2xl flex flex-col md:flex-row gap-6 shadow-sm items-center">
-                        <img
-                            src={sekolah}
-                            alt="Gedung Sekolah"
-                            className="w-full md:w-56 h-48 object-cover rounded-xl border border-slate-100"
-                        />
-                        <div className="flex flex-col justify-center">
-                            <span className="text-[11px] font-bold tracking-widest text-blue-600 mb-1">KUNJUNGI KAMI</span>
-                            <h3 className="text-xl font-bold text-slate-900 mb-2">Temukan kami di Banda Aceh</h3>
-                            <p className="text-xs text-slate-600 leading-relaxed mb-4">
-                                Jl. Stadion H. Dimurthala No. 5, Lampineung, Kota Baru, Kuta Alam, Banda Aceh, Aceh 23125
-                            </p>
-                            <a
-                                href="https://www.google.com/maps/place//data=!4m2!3m1!19sChIJ82gIjjc3QDARcqafB7UNRSk"
-                                target="_blank"
-                                rel="noopener noreferrer"
-                                className="text-xs font-semibold text-[#0b1b3d] hover:underline flex items-center gap-1"
-                            >
-                                Lihat lokasi sekolah &rarr;
-                            </a>
+                    <AnimatedContent
+                        className="lg:col-span-2"
+                        direction="vertical"
+                        distance={50}
+                        duration={0.8}
+                        delay={0.6}
+                        ease="power3.out"
+                        threshold={0.15}
+                        reverse={false}
+                    >
+                        <div className="lg:col-span-2 bg-white border border-slate-200 p-6 rounded-2xl flex flex-col md:flex-row gap-6 shadow-sm items-center">
+                            <img
+                                src={sekolah}
+                                alt="Gedung Sekolah"
+                                className="w-full md:w-56 h-48 object-cover rounded-xl border border-slate-100"
+                            />
+                            <div className="flex flex-col justify-center">
+                                <span className="text-[11px] font-bold tracking-widest text-blue-600 mb-1">KUNJUNGI KAMI</span>
+                                <h3 className="text-xl font-bold text-slate-900 mb-2">Temukan kami di Banda Aceh</h3>
+                                <p className="text-xs text-slate-600 leading-relaxed mb-4">
+                                    Jl. Stadion H. Dimurthala No. 5, Lampineung, Kota Baru, Kuta Alam, Banda Aceh, Aceh 23125
+                                </p>
+                                <a
+                                    href="https://www.google.com/maps/place//data=!4m2!3m1!19sChIJ82gIjjc3QDARcqafB7UNRSk"
+                                    target="_blank"
+                                    rel="noopener noreferrer"
+                                    className="text-xs font-semibold text-[#0b1b3d] hover:underline flex items-center gap-1"
+                                >
+                                    Lihat lokasi sekolah &rarr;
+                                </a>
+                            </div>
                         </div>
-                    </div>
+                    </AnimatedContent>
 
 
-                    <div className="bg-[#FAF6F0] border border-orange-100 p-6 rounded-2xl flex flex-col justify-between shadow-sm">
-                        <div>
-                            <span className="text-[11px] font-bold tracking-widest text-slate-500 mb-1 block">SEBELUM BERKUNJUNG</span>
-                            <h3 className="text-base font-bold text-slate-900 mb-2">Rencanakan kunjungan Anda</h3>
-                            <p className="text-xs text-slate-600 leading-relaxed mb-4">
-                                Silakan hubungi sekolah terlebih dahulu untuk memastikan jam layanan dan membuat janji kunjungan.
-                            </p>
+                    <AnimatedContent
+                        direction="vertical"
+                        distance={50}
+                        duration={0.8}
+                        delay={0.75}
+                        ease="power3.out"
+                        threshold={0.15}
+                        reverse={false}
+                    >
+                        <div className="bg-[#FAF6F0] border border-orange-100 p-6 rounded-2xl flex flex-col justify-between shadow-sm">
+                            <div>
+                                <span className="text-[11px] font-bold tracking-widest text-slate-500 mb-1 block">SEBELUM BERKUNJUNG</span>
+                                <h3 className="text-base font-bold text-slate-900 mb-2">Rencanakan kunjungan Anda</h3>
+                                <p className="text-xs text-slate-600 leading-relaxed mb-4">
+                                    Silakan hubungi sekolah terlebih dahulu untuk memastikan jam layanan dan membuat janji kunjungan.
+                                </p>
+                            </div>
+                            <div>
+                                <span className="text-xs text-slate-500 block mb-1">Instagram</span>
+                                <a
+                                    href={infoKontak.instagramUrl}
+                                    target="_blank"
+                                    rel="noopener noreferrer"
+                                    className="text-xs font-bold text-slate-900 hover:text-blue-600 transition"
+                                >
+                                    {infoKontak.instagramHandle}
+                                </a>
+                            </div>
                         </div>
-                        <div>
-                            <span className="text-xs text-slate-500 block mb-1">Instagram</span>
-                            <a
-                                href={infoKontak.instagramUrl}
-                                target="_blank"
-                                rel="noopener noreferrer"
-                                className="text-xs font-bold text-slate-900 hover:text-blue-600 transition"
-                            >
-                                {infoKontak.instagramHandle}
-                            </a>
-                        </div>
-                    </div>
+                    </AnimatedContent>
 
                 </div>
 
