@@ -1,6 +1,6 @@
 const ArrGuru2 = [
-  { nama: "Budi Santoso", mapel: "Matematika", image: "https://placehold.co/600x400" },
-  { nama: "Siti Aminah", mapel: "IPAS", image: "https://placehold.co/600x400" },
+  { nama: "Budi Santoso", mapel: "Senbud", image: "https://placehold.co/600x400" },
+  { nama: "Siti Aminah", mapel: "Senbud", image: "https://placehold.co/600x400" },
   { nama: "Ahmad Fauzi", mapel: "B. Indo", image: "https://placehold.co/600x400" },
   { nama: "Dewi Lestari", mapel: "PAI", image: "https://placehold.co/600x400" },
   { nama: "Rian Pratama", mapel: "B. Inggris", image: "https://placehold.co/600x400" },
@@ -9,8 +9,8 @@ const ArrGuru2 = [
   { nama: "Rizky Ramadhan", mapel: "Informatika", image: "https://placehold.co/600x400" },
   { nama: "Putri Ananda", mapel: "RPL", image: "https://placehold.co/600x400" },
   { nama: "Eko Prasetyo", mapel: "TKJ", image: "https://placehold.co/600x400" },
-  { nama: "Fitri Handayani", mapel: "TJA", image: "https://placehold.co/600x400" },
-  { nama: "Dimas Anggara", mapel: "PF", image: "https://placehold.co/600x400" },
+  { nama: "Fitri Handayani", mapel: "Olahraga", image: "https://placehold.co/600x400" },
+  { nama: "Dimas Anggara", mapel: "Olahraga", image: "https://placehold.co/600x400" },
   { nama: "Maya Sari", mapel: "Matematika", image: "https://placehold.co/600x400" },
   { nama: "Agus Setiawan", mapel: "IPAS", image: "https://placehold.co/600x400" },
   { nama: "Rina Marlina", mapel: "B. Indo", image: "https://placehold.co/600x400" },
@@ -27,7 +27,7 @@ const ArrGuru2 = [
   { nama: "Yoga Pratama", mapel: "IPAS", image: "https://placehold.co/600x400" },
   { nama: "Tika Puspita", mapel: "B. Indo", image: "https://placehold.co/600x400" },
   { nama: "Irfan Hakim", mapel: "PAI", image: "https://placehold.co/600x400" },
-  { nama: "Siska Melina", mapel: "B. Inggris", image: "https://placehold.co/600x400" },
+  { nama: "Siska Melina", mapel: "Senbud", image: "https://placehold.co/600x400" },
   { nama: "Bayu Buana", mapel: "PPKn", image: "https://placehold.co/600x400" },
   { nama: "Indah Permata", mapel: "Sejarah", image: "https://placehold.co/600x400" },
   { nama: "Gilang Ramadhan", mapel: "Informatika", image: "https://placehold.co/600x400" },
@@ -68,5 +68,14 @@ const ArrGuru2 = [
   { nama: "Chicco Jerikho", mapel: "Sejarah", image: "https://placehold.co/600x400" },
   { nama: "Putri Marino", mapel: "Informatika", image: "https://placehold.co/600x400" }
 ];
+
+
+const kejuruanGuru = ArrGuru2.filter((guru) => {
+  const kejuruanSubjects = ["RPL", "TKJ", "TJA", "PF"];
+  return kejuruanSubjects.includes(guru.mapel);
+});
+
+console.log(kejuruanGuru); 
+
 
 export default ArrGuru2;
